@@ -1,5 +1,6 @@
 # CompteBancaire
 Explication
+
 Lecture du fichier : Les trois premières lignes contiennent les métadonnées (solde de référence et taux de change). Les lignes suivantes sont les transactions.
 
 Parsing : Utilisation de CultureInfo.InvariantCulture pour interpréter les nombres avec le point décimal.
@@ -25,3 +26,5 @@ Les dates sont interprétées avec le format français (jour/mois/année).
 Les montants sont en decimal pour éviter les erreurs d’arrondi.
 
 La validation est basique mais couvre les cas courants.
+
+<img width="1481" height="252" alt="image" src="https://github.com/user-attachments/assets/ee181b4b-97cc-478e-b2fa-74794ecda615" />
